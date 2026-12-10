@@ -47,6 +47,12 @@ fi
 echo "==> Applying Ximera package workarounds"
 node xmScripts/patch-tex4npm.cjs
 
+if [[ "${XM_KEEP_TEX_LOGS:-}" == "1" ]]; then
+  echo "==> Keeping TeX .log files (XM_KEEP_TEX_LOGS=1)"
+  sed -i.bak "s/'.xref', '.log',/'.xref',/" node_modules/tex4npm/src/artifacts.js
+  grep -q "'.log'" node_modules/tex4npm/src/artifacts.js && echo "WARNING: could not switch off .log clean-up" || true
+fi
+
 echo "==> Creating missing .xbb image-size files"
 find . \
   -path ./node_modules -prune -o \

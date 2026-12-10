@@ -47,7 +47,13 @@ jobs:
           node-version: 22
 
       - name: Run Ximera build
+        env:
+          XM_KEEP_TEX_LOGS: "1"   # leave each page's TeX .log in place so the step below can save it
         run: ./xmScripts/xmlatex2 --install-deps
+
+      - name: Do not publish the TeX logs
+        if: always()
+        run: find dist -name '*.log' -delete || true
 
       
       - name: Keep the TeX logs (for finding pages that stop early)
