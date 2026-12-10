@@ -1,0 +1,4 @@
+{
+    "name": "Ximera build environment",
+    "image": "ghcr.io/wiobber/ximeralatex:xloud.0.2",
+}
