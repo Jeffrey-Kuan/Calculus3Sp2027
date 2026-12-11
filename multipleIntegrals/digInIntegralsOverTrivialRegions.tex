@@ -106,14 +106,70 @@ where $(x_i^*,y_j^*)$ is a point in $(i,j)$-rectangle:
         colormap/cool,clip=false,
       ]
       %% 12 lines
-      \pgfplotsinvokeforeach{0,0.1667,...,2}{
-        \draw[gray] (axis cs: #1,-1,0) -- (axis cs: #1 , 1,0);
-      }
+      %% loop over {0,0.1667,...,2} written out (12 values)
+
+        \draw[gray] (axis cs: 0,-1,0) -- (axis cs: 0 , 1,0);
+      
+        \draw[gray] (axis cs: 0.1667,-1,0) -- (axis cs: 0.1667 , 1,0);
+      
+        \draw[gray] (axis cs: 0.3334,-1,0) -- (axis cs: 0.3334 , 1,0);
+      
+        \draw[gray] (axis cs: 0.5001,-1,0) -- (axis cs: 0.5001 , 1,0);
+      
+        \draw[gray] (axis cs: 0.6668,-1,0) -- (axis cs: 0.6668 , 1,0);
+      
+        \draw[gray] (axis cs: 0.8335,-1,0) -- (axis cs: 0.8335 , 1,0);
+      
+        \draw[gray] (axis cs: 1.0002,-1,0) -- (axis cs: 1.0002 , 1,0);
+      
+        \draw[gray] (axis cs: 1.1669,-1,0) -- (axis cs: 1.1669 , 1,0);
+      
+        \draw[gray] (axis cs: 1.3336,-1,0) -- (axis cs: 1.3336 , 1,0);
+      
+        \draw[gray] (axis cs: 1.5003,-1,0) -- (axis cs: 1.5003 , 1,0);
+      
+        \draw[gray] (axis cs: 1.667,-1,0) -- (axis cs: 1.667 , 1,0);
+      
+        \draw[gray] (axis cs: 1.8337,-1,0) -- (axis cs: 1.8337 , 1,0);
+      
 
       %% 16 lines
-      \pgfplotsinvokeforeach{-1,-.875,...,1}{
-        \draw[gray] (axis cs: 0,#1,0) -- (axis cs: 2 ,#1,0);
-      }
+      %% loop over {-1,-.875,...,1} written out (17 values)
+
+        \draw[gray] (axis cs: 0,-1,0) -- (axis cs: 2 ,-1,0);
+      
+        \draw[gray] (axis cs: 0,-0.875,0) -- (axis cs: 2 ,-0.875,0);
+      
+        \draw[gray] (axis cs: 0,-0.75,0) -- (axis cs: 2 ,-0.75,0);
+      
+        \draw[gray] (axis cs: 0,-0.625,0) -- (axis cs: 2 ,-0.625,0);
+      
+        \draw[gray] (axis cs: 0,-0.5,0) -- (axis cs: 2 ,-0.5,0);
+      
+        \draw[gray] (axis cs: 0,-0.375,0) -- (axis cs: 2 ,-0.375,0);
+      
+        \draw[gray] (axis cs: 0,-0.25,0) -- (axis cs: 2 ,-0.25,0);
+      
+        \draw[gray] (axis cs: 0,-0.125,0) -- (axis cs: 2 ,-0.125,0);
+      
+        \draw[gray] (axis cs: 0,0,0) -- (axis cs: 2 ,0,0);
+      
+        \draw[gray] (axis cs: 0,0.125,0) -- (axis cs: 2 ,0.125,0);
+      
+        \draw[gray] (axis cs: 0,0.25,0) -- (axis cs: 2 ,0.25,0);
+      
+        \draw[gray] (axis cs: 0,0.375,0) -- (axis cs: 2 ,0.375,0);
+      
+        \draw[gray] (axis cs: 0,0.5,0) -- (axis cs: 2 ,0.5,0);
+      
+        \draw[gray] (axis cs: 0,0.625,0) -- (axis cs: 2 ,0.625,0);
+      
+        \draw[gray] (axis cs: 0,0.75,0) -- (axis cs: 2 ,0.75,0);
+      
+        \draw[gray] (axis cs: 0,0.875,0) -- (axis cs: 2 ,0.875,0);
+      
+        \draw[gray] (axis cs: 0,1,0) -- (axis cs: 2 ,1,0);
+      
 
 
       %% \pgfplotsinvokeforeach{-1,-.875,...,1}{

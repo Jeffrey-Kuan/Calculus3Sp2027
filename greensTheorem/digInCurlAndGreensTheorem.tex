@@ -294,29 +294,93 @@ to the direction of the field vectors:
         xmin=0,xmax=26,
         ymin=-12,ymax=24,
       ]
-      \pgfplotsinvokeforeach{1,3,...,23}{
-        \addplot[penColor,thick,->] coordinates{ (1,#1) (1,#1+1) };
-      }
+      %% loop over {1,3,...,23} written out (12 values)
 
-      \pgfplotsinvokeforeach{1,4,...,24}{
-        \addplot[penColor,thick,->] coordinates{ (5,#1) (5,#1+2) };
-      }
+        \addplot[penColor,thick,->] coordinates{ (1,1) (1,1+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,3) (1,3+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,5) (1,5+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,7) (1,7+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,9) (1,9+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,11) (1,11+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,13) (1,13+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,15) (1,15+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,17) (1,17+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,19) (1,19+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,21) (1,21+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (1,23) (1,23+1) };
+      
 
-      \pgfplotsinvokeforeach{1,5,...,24}{
-        \addplot[penColor,thick,->] coordinates{ (9,#1) (9,#1+3) };
-      }
+      %% loop over {1,4,...,24} written out (8 values)
 
-      \pgfplotsinvokeforeach{1,7,...,24}{
-        \addplot[penColor,thick,->] coordinates{ (13,#1) (13,#1+5) };
-      }
+        \addplot[penColor,thick,->] coordinates{ (5,1) (5,1+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (5,4) (5,4+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (5,7) (5,7+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (5,10) (5,10+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (5,13) (5,13+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (5,16) (5,16+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (5,19) (5,19+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (5,22) (5,22+2) };
+      
 
-      \pgfplotsinvokeforeach{1,9,...,24}{
-        \addplot[penColor,thick,->] coordinates{ (17,#1) (17,#1+7) };
-      }
+      %% loop over {1,5,...,24} written out (6 values)
 
-      \pgfplotsinvokeforeach{1,13,...,24}{
-        \addplot[penColor,thick,->] coordinates{ (21,#1) (21,#1+11) };
-      }
+        \addplot[penColor,thick,->] coordinates{ (9,1) (9,1+3) };
+      
+        \addplot[penColor,thick,->] coordinates{ (9,5) (9,5+3) };
+      
+        \addplot[penColor,thick,->] coordinates{ (9,9) (9,9+3) };
+      
+        \addplot[penColor,thick,->] coordinates{ (9,13) (9,13+3) };
+      
+        \addplot[penColor,thick,->] coordinates{ (9,17) (9,17+3) };
+      
+        \addplot[penColor,thick,->] coordinates{ (9,21) (9,21+3) };
+      
+
+      %% loop over {1,7,...,24} written out (4 values)
+
+        \addplot[penColor,thick,->] coordinates{ (13,1) (13,1+5) };
+      
+        \addplot[penColor,thick,->] coordinates{ (13,7) (13,7+5) };
+      
+        \addplot[penColor,thick,->] coordinates{ (13,13) (13,13+5) };
+      
+        \addplot[penColor,thick,->] coordinates{ (13,19) (13,19+5) };
+      
+
+      %% loop over {1,9,...,24} written out (3 values)
+
+        \addplot[penColor,thick,->] coordinates{ (17,1) (17,1+7) };
+      
+        \addplot[penColor,thick,->] coordinates{ (17,9) (17,9+7) };
+      
+        \addplot[penColor,thick,->] coordinates{ (17,17) (17,17+7) };
+      
+
+      %% loop over {1,13,...,24} written out (2 values)
+
+        \addplot[penColor,thick,->] coordinates{ (21,1) (21,1+11) };
+      
+        \addplot[penColor,thick,->] coordinates{ (21,13) (21,13+11) };
+      
             
       \addplot[penColor,thick,->] coordinates{ (25,1) (25,24) };
  
@@ -341,29 +405,93 @@ And:
         xmin=0,xmax=26,
         ymin=-12,ymax=24,
       ]
-      \pgfplotsinvokeforeach{1,3,...,23}{
-        \addplot[penColor,thick,->] coordinates{ (25,#1) (25,#1+1) };
-      }
+      %% loop over {1,3,...,23} written out (12 values)
 
-      \pgfplotsinvokeforeach{1,4,...,24}{
-        \addplot[penColor,thick,->] coordinates{ (21,#1) (21,#1+2) };
-      }
+        \addplot[penColor,thick,->] coordinates{ (25,1) (25,1+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,3) (25,3+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,5) (25,5+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,7) (25,7+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,9) (25,9+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,11) (25,11+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,13) (25,13+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,15) (25,15+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,17) (25,17+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,19) (25,19+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,21) (25,21+1) };
+      
+        \addplot[penColor,thick,->] coordinates{ (25,23) (25,23+1) };
+      
 
-      \pgfplotsinvokeforeach{1,5,...,24}{
-        \addplot[penColor,thick,->] coordinates{ (17,#1) (17,#1+3) };
-      }
+      %% loop over {1,4,...,24} written out (8 values)
 
-      \pgfplotsinvokeforeach{1,7,...,24}{
-        \addplot[penColor,thick,->] coordinates{ (13,#1) (13,#1+5) };
-      }
+        \addplot[penColor,thick,->] coordinates{ (21,1) (21,1+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (21,4) (21,4+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (21,7) (21,7+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (21,10) (21,10+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (21,13) (21,13+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (21,16) (21,16+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (21,19) (21,19+2) };
+      
+        \addplot[penColor,thick,->] coordinates{ (21,22) (21,22+2) };
+      
 
-      \pgfplotsinvokeforeach{1,9,...,24}{
-        \addplot[penColor,thick,->] coordinates{ (9,#1) (9,#1+7) };
-      }
+      %% loop over {1,5,...,24} written out (6 values)
 
-      \pgfplotsinvokeforeach{1,13,...,24}{
-        \addplot[penColor,thick,->] coordinates{ (5,#1) (5,#1+11) };
-      }
+        \addplot[penColor,thick,->] coordinates{ (17,1) (17,1+3) };
+      
+        \addplot[penColor,thick,->] coordinates{ (17,5) (17,5+3) };
+      
+        \addplot[penColor,thick,->] coordinates{ (17,9) (17,9+3) };
+      
+        \addplot[penColor,thick,->] coordinates{ (17,13) (17,13+3) };
+      
+        \addplot[penColor,thick,->] coordinates{ (17,17) (17,17+3) };
+      
+        \addplot[penColor,thick,->] coordinates{ (17,21) (17,21+3) };
+      
+
+      %% loop over {1,7,...,24} written out (4 values)
+
+        \addplot[penColor,thick,->] coordinates{ (13,1) (13,1+5) };
+      
+        \addplot[penColor,thick,->] coordinates{ (13,7) (13,7+5) };
+      
+        \addplot[penColor,thick,->] coordinates{ (13,13) (13,13+5) };
+      
+        \addplot[penColor,thick,->] coordinates{ (13,19) (13,19+5) };
+      
+
+      %% loop over {1,9,...,24} written out (3 values)
+
+        \addplot[penColor,thick,->] coordinates{ (9,1) (9,1+7) };
+      
+        \addplot[penColor,thick,->] coordinates{ (9,9) (9,9+7) };
+      
+        \addplot[penColor,thick,->] coordinates{ (9,17) (9,17+7) };
+      
+
+      %% loop over {1,13,...,24} written out (2 values)
+
+        \addplot[penColor,thick,->] coordinates{ (5,1) (5,1+11) };
+      
+        \addplot[penColor,thick,->] coordinates{ (5,13) (5,13+11) };
+      
             
       \addplot[penColor,thick,->] coordinates{ (1,1) (1,24) };
  
@@ -399,29 +527,74 @@ curl) but does not have global rotation.
               xtick={-3,...,3},
               ytick={-2,...,2},
 	    ]
-            \pgfplotsinvokeforeach{-2,...,2}{
-              \fill[penColor] (axis cs:0,#1) circle (2pt);
-              }
-            \pgfplotsinvokeforeach{-2,...,1}{
+            %% loop over {-2,...,2} written out (5 values)
+
+              \fill[penColor] (axis cs:0,-2) circle (2pt);
+              
+              \fill[penColor] (axis cs:0,-1) circle (2pt);
+              
+              \fill[penColor] (axis cs:0,0) circle (2pt);
+              
+              \fill[penColor] (axis cs:0,1) circle (2pt);
+              
+              \fill[penColor] (axis cs:0,2) circle (2pt);
+              
+            %% loop over {-2,...,1} written out (4 values)
+
               \addplot[penColor,thick,->] coordinates{
-                (1,#1+.05) (1,#1+.95) 
+                (1,-2+.05) (1,-2+.95) 
               };
-            }
-            \pgfplotsinvokeforeach{-2,...,1}{
+            
               \addplot[penColor,thick,->] coordinates{
-                (-1,.95 + #1) (-1,#1+.05) 
+                (1,-1+.05) (1,-1+.95) 
               };
-            }
-            \pgfplotsinvokeforeach{-2,0}{
+            
               \addplot[penColor,thick,->] coordinates{
-                (2,#1+.05) (2,#1+1.95) 
+                (1,0+.05) (1,0+.95) 
               };
-            }
-            \pgfplotsinvokeforeach{-2,0}{
+            
               \addplot[penColor,thick,->] coordinates{
-                (-2,1.95 + #1) (-2,#1+.05) 
+                (1,1+.05) (1,1+.95) 
               };
-            }
+            
+            %% loop over {-2,...,1} written out (4 values)
+
+              \addplot[penColor,thick,->] coordinates{
+                (-1,.95 + -2) (-1,-2+.05) 
+              };
+            
+              \addplot[penColor,thick,->] coordinates{
+                (-1,.95 + -1) (-1,-1+.05) 
+              };
+            
+              \addplot[penColor,thick,->] coordinates{
+                (-1,.95 + 0) (-1,0+.05) 
+              };
+            
+              \addplot[penColor,thick,->] coordinates{
+                (-1,.95 + 1) (-1,1+.05) 
+              };
+            
+            %% loop over {-2,0} written out (2 values)
+
+              \addplot[penColor,thick,->] coordinates{
+                (2,-2+.05) (2,-2+1.95) 
+              };
+            
+              \addplot[penColor,thick,->] coordinates{
+                (2,0+.05) (2,0+1.95) 
+              };
+            
+            %% loop over {-2,0} written out (2 values)
+
+              \addplot[penColor,thick,->] coordinates{
+                (-2,1.95 + -2) (-2,-2+.05) 
+              };
+            
+              \addplot[penColor,thick,->] coordinates{
+                (-2,1.95 + 0) (-2,0+.05) 
+              };
+            
             \addplot[penColor,thick,->] coordinates{
                 (3,-1.5) (3,1.5) 
               };
