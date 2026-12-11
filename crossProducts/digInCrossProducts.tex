@@ -64,6 +64,7 @@ we can form a parallelogram as below.
   \node[above right] at (.4,.2) {$\theta$}; 
 \end{tikzpicture}
 \end{image}
+\figurelabel{4.1}
 \xmalt{A shaded parallelogram with two sides formed by the vectors v and w starting at the same corner. The angle theta is measured counterclockwise from v to w.}
 The determinant gives the (signed) area of this parallelogram, where
 the sign of the area is given by the sign of the angle $\theta$ (drawn
@@ -123,6 +124,7 @@ this is true, make a rectangle around the parallelogram as below.
   \node[below right,penColor2] at (1,1.5) {$\vec{w}$}; %% <c,d>
 \end{tikzpicture}
 \end{image}
+\figurelabel{4.2}
 \xmalt{The parallelogram formed by v and w drawn inside a rectangle of width a plus c and height b plus d. The parts of the rectangle outside the parallelogram are two small rectangles with sides b and c, two triangles with legs a and b, and two triangles with legs c and d.}
 Now, we see that the area of the parallelogram is
 \[
@@ -165,6 +167,7 @@ we think of the terms as follows.
             \node at (0,-.7) {${\color{blue!50!black}ad}-{\color{red!50!black}bc}$};
   \end{tikzpicture}
 \end{image}
+\figurelabel{4.3}
 \xmalt{A 2 by 2 matrix with rows a, b and c, d. A blue arrow runs along the diagonal from a to d and a red arrow runs along the diagonal from b to c. Below it is written a d minus b c, with a d in blue and b c in red.}
 
 
@@ -234,6 +237,7 @@ we think of the terms as follows.
     \end{bmatrix}$}};
 \end{tikzpicture}
 \end{image}
+\figurelabel{4.4}
 \xmalt{The determinant of the 3 by 3 matrix with rows a1 a2 a3, b1 b2 b3, c1 c2 c3 written as a1 times the 2 by 2 determinant with rows b2 b3 and c2 c3, minus a2 times the determinant with rows b1 b3 and c1 c3, plus a3 times the determinant with rows b1 b2 and c1 c2. Under each term is a copy of the matrix with that entry's row and column replaced by dots, showing which entries remain.}
 This equals
 \[
@@ -390,6 +394,7 @@ provides us with a useful memory tool for computing the cross product.  The patt
         \end{bmatrix}$}};
   \end{tikzpicture}
 \end{image}
+\figurelabel{4.5}
 \xmalt{The determinant of the 3 by 3 matrix with rows i-hat j-hat k-hat, a1 a2 a3, b1 b2 b3 written as i-hat times the 2 by 2 determinant with rows a2 a3 and b2 b3, minus j-hat times the determinant with rows a1 a3 and b1 b3, plus k-hat times the determinant with rows a1 a2 and b1 b2. Under each term is a copy of the matrix with that entry's row and column replaced by dots.}
   
 is efficient, because you immediately have the components of the
@@ -479,6 +484,7 @@ One way to remember the cross products of the unit vectors $\veci$, $\vecj$, and
   \node at (.87,-.5) {$\veck$};
 \end{tikzpicture}
 \end{image}
+\figurelabel{4.6}
 \xmalt{A circle with the unit vectors i-hat, j-hat and k-hat spaced around it. Arrows go around the circle from i-hat to j-hat, from j-hat to k-hat, and from k-hat back to i-hat.}
 
 Since we see that the cross product of two basic unit vectors produces
@@ -610,6 +616,7 @@ cross product.\index{right-hand rule}
   (364.9268,59.0600) node[above right] (text4212) {\scalebox{4}{$\vec{a}\cross\vec{b}$}};
 \end{tikzpicture}
 \end{image}
+\figurelabel{4.7}
 \xmalt{A right hand illustrating the right-hand rule: the index finger points in the direction of vector a, the middle finger points in the direction of vector b, and the thumb points up in the direction of a cross b.}
 
 
@@ -623,6 +630,7 @@ cross product.\index{right-hand rule}
       \node[below right,penColor2] at (1,1.5) {$\vec{b}$}; %% <c,d>
     \end{tikzpicture}
   \end{image}
+\figurelabel{4.8}
 \xmalt{Two vectors drawn from the same starting point: vector a points to the right and slightly up, and vector b points up and to the right at a steeper angle, counterclockwise from a.}
   Does $\vec{a}\cross\vec{b}$ point toward you or away from you?
   \begin{prompt}
@@ -722,6 +730,7 @@ product and geometry.
 \end{axis}
 \end{tikzpicture}
   \end{image}
+\figurelabel{4.9}
 \xmalt{Three-dimensional axes with a shaded parallelogram floating above the xy-plane. Two of its sides are the vectors a and b drawn from a common corner.}
   $|\vec{a}\cross\vec{b}|$ computes the area of the parallelogram
   spanned by $\vec{a}$ and $\vec{b}$.
@@ -734,6 +743,7 @@ product and geometry.
 	\draw (.8,0) -- (.8,.2) -- (1,.2);
       \end{tikzpicture}
     \end{image}
+\figurelabel{4.10}
 \xmalt{A parallelogram with base labeled b. A vertical segment labeled h, perpendicular to the base, marks its height.}
     is
     \[
@@ -757,6 +767,7 @@ product and geometry.
         \node[below,penColor2] at (1,0) {$\vec b$};
       \end{tikzpicture}
     \end{image}
+\figurelabel{4.11}
 \xmalt{A parallelogram formed by vectors a and b starting at the same corner, with angle theta between them. Vector b lies along the base, vector a is the slanted side, and a vertical segment labeled h runs from the tip of a down to the base at a right angle.}
     Trigonometry tells us that $h = |\vec{a}| \sin(\theta)$, and so the
     area of the parallelogram is
@@ -868,6 +879,7 @@ occur.
       \end{axis}
     \end{tikzpicture}
   \end{image}
+\figurelabel{4.12}
 \xmalt{A pipe drawn as a slanted line through the origin, rising to the right. The position vector r runs from the origin partway up the pipe. At the tip of r, a force vector F points up and to the left, and the angle between F and the pipe beyond that point is labeled pi over 3.}
   Assuming the $z$-axis is coming towards you (out of the page), is
   the torque produced in the positive or negative $z$ direction?

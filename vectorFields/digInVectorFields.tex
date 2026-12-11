@@ -46,6 +46,7 @@ being curves in the $(x,y)$-plane:
 %% \label{figure:sin-restricted}
 %% \end{figure*}
 \end{image}
+\figurelabel{23.1}
 \xmalt{The graph of y equals sine of x from negative pi to pi.}
 We've also studied vector-valued functions $\vec{f}:\R \to \R^n$.  We
 can interpret these functions as parametric curves in space:
@@ -78,6 +79,7 @@ can interpret these functions as parametric curves in space:
       \end{axis}
     \end{tikzpicture}
     \end{image}
+\figurelabel{23.2}
 \xmalt{A three-dimensional plot of a helix coiling around the x-axis, with several arrows from the origin to points on the curve.}
 We've also studied functions of several variables $F:\R^n \to \R$.  We
 can interpret these functions as surfaces in $\R^{n+1}$.  For example if $n=2$, then $F:\R^2\to\R$ plots a surface in $\R^3$:
@@ -107,6 +109,7 @@ can interpret these functions as surfaces in $\R^{n+1}$.  For example if $n=2$, 
     \end{axis}
   \end{tikzpicture}
 \end{image}
+\figurelabel{23.3}
 \xmalt{A three-dimensional plot of a saddle-shaped surface, a hyperbolic paraboloid.}
 
 Now we are ready for a new type of function.
@@ -123,6 +126,7 @@ each point in the $(x,y)$-plane we have a vector.
 \begin{image}
   \includegraphics{egField.png}
 \end{image}
+\figurelabel{23.4}
 \xmalt{A vector field on the square from negative 1 to 1 in x and y: an arrow is drawn at each point of a grid, and the arrows vary in length and direction from point to point.}
 To some extent functions like this have been around us for a while,
 for if
@@ -197,6 +201,7 @@ then $\grad G$ is a vector-field.  Let's be explicit and write a definition.
 
     \end{tikzpicture}
   \end{image}
+\figurelabel{23.5}
 \xmalt{A table describing a vector field, with x equal to 1, 2, 3, 4 across the bottom and y equal to 5, 6, 7 up the side. Row y equals 7: i minus j; negative 2 j; negative 2 i minus 2 j; i. Row y equals 6: 3 j; the zero vector; 2 i minus 3 j; i minus 2 j. Row y equals 5: i plus 2 j; negative 3 j; 2 j; 2 i plus 4 j.}
   What is $\vec{F}(1,7)$?
   \begin{prompt}
@@ -227,6 +232,7 @@ then $\grad G$ is a vector-field.  Let's be explicit and write a definition.
   \begin{image}
     \includegraphics{constField.png}
   \end{image}
+\figurelabel{23.6}
 \xmalt{A vector field in which every arrow is identical: each one points to the right and upward, about 2 units to the right for every 1 unit up.}
   Which vector field is illustrated by this picture?
   \begin{multipleChoice}
@@ -271,6 +277,7 @@ examples of radial vector fields.
   \begin{image}
     \includegraphics{radField1.png}
   \end{image}
+\figurelabel{23.7}
 \xmalt{A vector field in which every arrow points directly away from the origin, and all the arrows have the same length.}
 Those vectors are all pointing away from the central point!
 \end{example}
@@ -282,6 +289,7 @@ Those vectors are all pointing away from the central point!
   \begin{image}
     \includegraphics{radField2.png}
   \end{image}
+\figurelabel{23.8}
 \xmalt{A vector field in which every arrow points directly toward the origin. The arrows are longer close to the origin and shorter far from it.}
   Those vectors are all pointing toward the central point.
 \end{example}
@@ -291,6 +299,7 @@ Those vectors are all pointing away from the central point!
   \begin{image}
     \includegraphics{radField3.png}
   \end{image}
+\figurelabel{23.9}
 \xmalt{A three-dimensional vector field in which every arrow points directly away from the origin, with longer arrows farther out.}
   This is a three-dimensional vector field where all the vectors are
   pointing away from the central point.
@@ -345,6 +354,7 @@ human eye. Let's show you a few examples.
   \begin{image}
     \includegraphics{rotField.png}
   \end{image}
+\figurelabel{23.10}
 \xmalt{A vector field whose arrows circle the origin counterclockwise. The arrows are longer farther from the origin.}
   This vector field looks like it has counterclockwise rotation.
 \end{example}
@@ -357,6 +367,7 @@ human eye. Let's show you a few examples.
   \begin{image}
     \includegraphics{rotFieldNot.png}
   \end{image}
+\figurelabel{23.11}
 \xmalt{A vector field whose arrows circle around the origin. The arrows are longest close to the origin and get shorter farther away.}
   This vector field looks like it has clockwise rotation.
 \end{example}
@@ -372,6 +383,7 @@ this:
   \begin{image}
     \includegraphics{rotField3.png}
   \end{image}
+\figurelabel{23.12}
 \xmalt{A three-dimensional vector field in a box, with arrows circling around a central axis.}
 In the sections to come, we will use calculus to precisely explain
 what we mean by ``local rotation.'' This property will be called
@@ -408,17 +420,20 @@ Let's take a look at a gradient field.
   \begin{image}
     \includegraphics{surf1.png}
   \end{image}
+\figurelabel{23.13}
 \xmalt{A three-dimensional plot of a wavy surface with two ridges and a valley between them.}
   The gradient field of $F$ looks like this:
   \begin{image}
     \includegraphics{gradField1.png}
   \end{image}
+\figurelabel{23.14}
 \xmalt{The gradient field of the function: a grid of arrows of varying length and direction. The arrows point toward the places where the surface is highest and away from where it is lowest.}
   Note we can see the vector pointing in the initial direction of
   greatest increase. Let's see a plot of both together:
   \begin{image}
     \includegraphics{gradSurf1.png}
   \end{image}
+\figurelabel{23.15}
 \xmalt{The wavy surface with the arrows of its gradient field drawn on top of it; the arrows point uphill.}
 \end{example}
 
@@ -441,6 +456,7 @@ Let's take a look at a gradient field.
   \begin{image}
     \includegraphics{surf2.png}
   \end{image}
+\figurelabel{23.16}
 \xmalt{A three-dimensional plot of a surface that is nearly flat away from the origin and shoots up in a tall, narrow spike at the origin.}
   The gradient field of $F$
   \[
@@ -450,12 +466,14 @@ Let's take a look at a gradient field.
   \begin{image}
     \includegraphics{gradField2.png}
   \end{image}
+\figurelabel{23.17}
 \xmalt{The gradient field of the function: every arrow points directly toward the origin, and the arrows are longer close to the origin.}
   Note we can see the vector pointing in the initial direction of
   greatest increase. Let's see a plot of both together:
   \begin{image}
     \includegraphics{gradSurf2.png}
   \end{image}
+\figurelabel{23.18}
 \xmalt{The spiked surface with the arrows of its gradient field drawn beneath it, all pointing toward the origin, uphill toward the spike.}
 \end{example}
 
@@ -518,6 +536,7 @@ Now we give a method to determine if a field is a gradient field.
     \node at (4,0) {$\underbrace{C^\infty(\R^2,\R^2)}_{\text{vector fields}}$};
   \end{tikzpicture}
 \end{image}
+\figurelabel{23.19}
 \xmalt{A diagram showing the gradient as an arrow from the set of infinitely differentiable functions from R 2 to R, labeled functions of several variables, to the set of infinitely differentiable functions from R 2 to R 2, labeled vector fields.}
 So $\vec{G}(x,y) = \vector{M(x,y),N(x,y)}$ if and only if there is
 some function $F:\R^2\to\R$ where

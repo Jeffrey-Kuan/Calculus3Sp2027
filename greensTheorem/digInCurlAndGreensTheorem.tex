@@ -217,6 +217,7 @@ with two field vectors. If $\vec{F}(x,y) = \vector{M(x,y),N(x,y)}$
     \end{axis}
   \end{tikzpicture}
 \end{image}
+\figurelabel{25.1}
 \xmalt{A beach ball drawn as a ring with four spokes, with an arrow showing it turning counterclockwise. A short field vector points up on its left side and a long field vector points up on its right side. A note reads: Since the length of the field vector increases as we increase x, we see that the partial derivative of N with respect to x is greater than 0.}
 we see that the right field vector is larger than the left, thus
 giving the ``beach-ball'' a counterclockwise rotation.  In an entirely
@@ -267,6 +268,7 @@ similar way, if we have
     \end{axis}
   \end{tikzpicture}
 \end{image}
+\figurelabel{25.2}
 \xmalt{The beach ball with an arrow showing it turning counterclockwise. A short field vector points to the right above it and a long field vector points to the right below it. A note reads: Since the length of the field vector decreases as we increase y, we see that negative the partial derivative of M with respect to y is greater than 0.}
 we see that the bottom field vector is larger than the top, thus
 giving the ``beach-ball'' a counterclockwise rotation. Thus the curl
@@ -280,6 +282,7 @@ example of a vector field with nonzero curl is $\vec{F}(x,y) =
 \begin{image}
   \includegraphics{rotField.png}
 \end{image}
+\figurelabel{25.3}
 \xmalt{A vector field whose arrows circle the origin counterclockwise. The arrows are longer farther from the origin.}
 
 In essence, the scalar curl measures how the magnitude of the field
@@ -394,6 +397,7 @@ to the direction of the field vectors:
     \end{axis}
   \end{tikzpicture}
 \end{image}
+\figurelabel{25.4}
 \xmalt{Columns of vertical arrows all pointing up. The arrows get longer from each column to the next, moving to the right. A note reads: Since the magnitude of the field vectors increases as we move to the right, perpendicularly to the direction of the field vectors, the scalar curl is positive.}
 And:
 \begin{image}
@@ -505,6 +509,7 @@ And:
     \end{axis}
   \end{tikzpicture}
 \end{image}
+\figurelabel{25.5}
 \xmalt{Columns of vertical arrows all pointing up. The arrows get shorter from each column to the next, moving to the right. A note reads: Since the magnitude of the field vectors decreases as we move to the right, perpendicularly to the direction of the field vectors, the scalar curl is negative.}
 
 
@@ -612,6 +617,7 @@ curl) but does not have global rotation.
           \end{axis}
         \end{tikzpicture}
       \end{image}
+\figurelabel{25.6}
 \xmalt{A vector field on a grid made of vertical arrows. To the right of the y-axis the arrows point up, and to the left they point down. The length of each arrow equals its distance from the y-axis: 1, 2 and 3 units at x equal to 1, 2 and 3, and the same lengths pointing down at x equal to negative 1, negative 2 and negative 3. On the y-axis the vectors are zero. The point a is marked at (2, 1).}
       Setting $\d x = 1$ and $\d y = 1$, estimate:
       \[
@@ -668,6 +674,7 @@ Now we'll show you a field that has global rotation but no local rotation!
   \begin{image}
     \includegraphics{rotFieldNot.png}
   \end{image}
+\figurelabel{25.7}
 \xmalt{A vector field whose arrows circle around the origin. The arrows are longest close to the origin and get shorter farther away.}
   Compute:
   \[
@@ -692,6 +699,7 @@ rotation in the \textit{opposite} direction!
   \begin{image}
     \includegraphics{oppoRotField.png}
   \end{image}
+\figurelabel{25.8}
 \xmalt{A vector field whose arrows circle around the origin. The arrows are long only very close to the origin and quickly become very short farther away.}
   Compute:
   \[
@@ -733,6 +741,7 @@ What does it mean? Well first of all, in three dimensions, curl is a \textit{vec
 \begin{image}%% https://commons.wikimedia.org/wiki/File:Occluded_mesocyclone_tornado5_-_NOAA.jpg
   \includegraphics{tornado.png}
 \end{image}
+\figurelabel{25.9}
 \xmalt{Photograph of a tornado under dark storm clouds. A yellow arrow drawn along the axis of the funnel points upward, with a small circular arrow around it showing the direction of rotation.}
 Here the vector pointing up is supposed to be the curl of the tornado.
 
@@ -774,6 +783,7 @@ In the single variable case we have:
     \node[below,inner sep=0pt,text width=4cm,scale=.5] at (1.65,-1) {we can compute the difference in the values of $f$ when evaluated on the boundary.};
   \end{tikzpicture}
 \end{image}
+\figurelabel{25.10}
 \xmalt{The equation: the integral from a to b of f prime of x dx equals f of b minus f of a. A note under the left side reads: To compute the signed area between f prime and the x-axis on the interval from a to b. A note under the right side reads: we can compute the difference in the values of f when evaluated on the boundary.}
 With line integrals we have:
 \begin{image}
@@ -797,6 +807,7 @@ With line integrals we have:
     \node[below,inner sep=0pt,text width=4cm,scale=.5] at (1.5,0) {we can compute the difference in the values of $F$ when evaluated on the boundary.};
   \end{tikzpicture}
 \end{image}
+\figurelabel{25.11}
 \xmalt{A curve C running from a point a to a point b, above the equation: the line integral over C of the gradient of F dot d p equals F of b minus F of a. A note under the left side reads: To compute the accumulation of the gradient of F along a curve C starting at a and ending at b. A note under the right side reads: we can compute the difference in the values of F when evaluated on the boundary.}
 We now introduce a new fundamental theorem of calculus involving the
 curl. It's called \textit{Green's Theorem}:
@@ -814,6 +825,7 @@ curl. It's called \textit{Green's Theorem}:
       \node[black,right] at (.5,1) {$C$};
     \end{tikzpicture}
   \end{image}
+\figurelabel{25.12}
 \xmalt{A shaded blob-shaped region labeled R. Its boundary curve is labeled C, with an arrowhead showing that it is traveled counterclockwise.}
   then
   \[
@@ -900,6 +912,7 @@ curl. It's called \textit{Green's Theorem}:
       \end{axis}
     \end{tikzpicture}
   \end{image}
+\figurelabel{25.13}
 \xmalt{Two directed curves on a grid that together form a closed loop with rounded corners. C sub 2 starts at the point (negative 6, 3), goes down to about (negative 6, 1), right to about (negative 4, 1), down to about (negative 4, negative 1), and right to the point (2, negative 1). C sub 1 starts at (2, negative 1), goes up to about (2, 1), left to about (negative 1, 1), up to about (negative 1, 3), and left back to (negative 6, 3).}
   If
   \[
@@ -935,11 +948,13 @@ consider this:
     \node[below,inner sep=0pt,text width=4cm,scale=.5] at (1.8,-1) {we can compute the accumulation of $\vec{F}$ along a boundary curve $C$.};
   \end{tikzpicture}
 \end{image}
+\figurelabel{25.14}
 \xmalt{The equation: the double integral over R of the curl of F dA equals the line integral around C of F dot d p. A note under the left side reads: To compute the double integral of the curl of F over a region R in the plane with boundary C. A note under the right side reads: we can compute the accumulation of F along a boundary curve C.}
 The ``hand-wavey'' reason this works is given by the picture below:
 \begin{image}
   \includegraphics{circulation.png}
 \end{image}
+\figurelabel{25.15}
 \xmalt{A hand-drawn sketch of a round region divided into many small triangles. Small arrows go around each triangle. Along the edges shared by two neighboring triangles the arrows point in opposite directions, so only the arrows going around the outer boundary of the whole region remain.}
 Basically, $\curl \vec{F}\d A$ measures the circulation (local
 rotation) in every little triangle above. Lining each of these little
@@ -1005,6 +1020,7 @@ $F$ through the chain to see what happens:
     \end{tikzcd}};
   \end{tikzpicture}
 \end{image}
+\figurelabel{25.16}
 \xmalt{A diagram with two rows. Top row: the set of smooth functions from R 2 to R, then an arrow labeled gradient to the set of smooth functions from R 2 to R 2, then an arrow labeled curl to the set of smooth functions from R 2 to R. Bottom row: F maps to the gradient of F, which maps to 0.}
 This is nothing more than a fancy way to say that $\curl\grad F =
 0$. However, we also have our two new fundamental theorems of
@@ -1018,6 +1034,7 @@ Green's Theorem. These theorems also fit on this sort of diagram:
     \end{tikzcd}};
   \end{tikzpicture}
 \end{image}
+\figurelabel{25.17}
 \xmalt{The same chain: the set of smooth functions from R 2 to R, an arrow labeled gradient to the set of smooth functions from R 2 to R 2, and an arrow labeled curl to the set of smooth functions from R 2 to R. Below the first arrow, a returning arrow is labeled FTLI, and below the second arrow, a returning arrow is labeled Green's Theorem.}
  The Fundamental Theorem of Line Integrals is in some sense about
  ``undoing'' the gradient. Green's Theorem is in some sense about

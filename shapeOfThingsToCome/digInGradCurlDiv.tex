@@ -35,6 +35,7 @@ two variables.
       \node[black,right] at (2,3) {$\vec{b}$};
     \end{tikzpicture}
 \end{image}
+\figurelabel{26.16}
 \xmalt{A curve that starts at a point labeled a, doubles back in a Z shape, and ends at a point labeled b. An arrowhead shows the direction of travel from a to b.}
   \[
   \int_C \grad F \dotp\d\vec{p} = F(\vec{b}) -F(\vec{a})
@@ -48,6 +49,7 @@ two variables.
       \node[black,right] at (.5,1) {$\partial R$};
     \end{tikzpicture}
   \end{image}
+\figurelabel{26.17}
 \xmalt{A shaded blob-shaped region labeled R. Its boundary curve is labeled boundary of R, with an arrowhead showing that it is traveled counterclockwise.}
   \[
   \iint_R \curl \vec{F} \d A = \oint_{\partial R} \vec{F} \dotp \d \vec{p}
@@ -125,6 +127,7 @@ Working in a similar way to how we worked above, let us recall the fundamental t
       \node[black,right] at (2,3) {$\vec{b}$};
     \end{tikzpicture}
 \end{image}
+\figurelabel{26.18}
 \xmalt{A curve that starts at a point labeled a, doubles back in a Z shape, and ends at a point labeled b. An arrowhead shows the direction of travel from a to b.}
   \[
   \int_C \grad F \dotp\d\vec{p} = F(\vec{b}) - F(\vec{a}) 
@@ -138,6 +141,7 @@ Working in a similar way to how we worked above, let us recall the fundamental t
       \draw[black,ultra thick] (0,1.5) ellipse (1.5 and .3);
     \end{tikzpicture}
   \end{image}
+\figurelabel{26.19}
 \xmalt{A dome-shaped surface sitting on an oval rim. The rim is the boundary curve of the surface.}
   \[
   \iint_R \curl\vec{F}\dotp \uvec{n} \d S = \oint_{\partial R} \vec{F} \dotp \d \vec{p}
@@ -149,6 +153,7 @@ Working in a similar way to how we worked above, let us recall the fundamental t
     \shade[ball color=gray!50!white] plot [smooth cycle] coordinates {(-1.5,2) (.5,1) (1.5,2) (.5,3) (-1.5,3)};
   \end{tikzpicture}
 \end{image}
+\figurelabel{26.20}
 \xmalt{A shaded solid blob, representing a solid region in three-dimensional space.}
 
   \[
@@ -227,6 +232,7 @@ we can make the following ``chain'' of derivatives:
     \end{tikzcd}};
   \end{tikzpicture}
 \end{image}
+\figurelabel{26.21}
 \xmalt{A diagram with two rows. Top row: the set of smooth functions from R 2 to R, then an arrow labeled gradient to the set of smooth functions from R 2 to R 2, then an arrow labeled curl to the set of smooth functions from R 2 to R. Bottom row: F maps to the gradient of F, which maps to 0.}
 From our work above (and from previous parts of this course) we will
 always have that $\curl\grad F = 0$.
@@ -244,6 +250,7 @@ the diagram:
     \end{tikzcd}};
   \end{tikzpicture}
 \end{image}
+\figurelabel{26.22}
 \xmalt{The same chain: the set of smooth functions from R 2 to R, an arrow labeled gradient to the set of smooth functions from R 2 to R 2, and an arrow labeled curl to the set of smooth functions from R 2 to R. Below the first arrow, a returning arrow is labeled FTLI, and below the second arrow, a returning arrow is labeled Green's Theorem.}
 
 Working in a similar way, we can make a chain of derivatives in three-dimensions as well:
@@ -257,6 +264,7 @@ Working in a similar way, we can make a chain of derivatives in three-dimensions
     \end{tikzcd}};
   \end{tikzpicture}
 \end{image}
+\figurelabel{26.23}
 \xmalt{A diagram with three rows. Top row: the set of smooth functions from R 3 to R, then an arrow labeled gradient to the set of smooth functions from R 3 to R 3, then an arrow labeled curl to the set of smooth functions from R 3 to R 3, then an arrow labeled divergence to the set of smooth functions from R 3 to R. Second row: F maps to the gradient of F, which maps to the zero vector. Third row, starting under the second set: the vector field G maps to the curl of G, which maps to 0.}
 From our work above, we always will have that $\curl\grad F = \vec{0}$
 and $\divergence\left(\curl \vec{G}\right) = 0$.
@@ -272,6 +280,7 @@ divergence, we can place these theorems into the diagram as well:
     \end{tikzcd}};
   \end{tikzpicture}
 \end{image}
+\figurelabel{26.24}
 \xmalt{The three-dimensional chain: the set of smooth functions from R 3 to R, an arrow labeled gradient to the set of smooth functions from R 3 to R 3, an arrow labeled curl to the set of smooth functions from R 3 to R 3, and an arrow labeled divergence to the set of smooth functions from R 3 to R. Below the three arrows are returning arrows labeled FTLI, Stokes' Theorem, and Divergence Theorem, in that order.}
 
 Now let's get crazy. Let's put all of our diagrams together into one big diagram: 
@@ -285,6 +294,7 @@ Now let's get crazy. Let's put all of our diagrams together into one big diagram
     \end{tikzcd}};
   \end{tikzpicture}
 \end{image}
+\figurelabel{26.25}
 \xmalt{Three chains stacked in a triangle. First row: smooth functions from R to R, an arrow labeled d over dx, smooth functions from R to R. Second row: smooth functions from R 2 to R, an arrow labeled gradient, smooth functions from R 2 to R 2, an arrow labeled curl, smooth functions from R 2 to R. Third row: smooth functions from R 3 to R, an arrow labeled gradient, smooth functions from R 3 to R 3, an arrow labeled curl, smooth functions from R 3 to R 3, an arrow labeled divergence, smooth functions from R 3 to R.}
 
 Checkout the values for $n$ in each of the $C^\infty(\R^m,\R^n)$:
@@ -299,6 +309,7 @@ Checkout the values for $n$ in each of the $C^\infty(\R^m,\R^n)$:
     \end{tikzcd}};
   \end{tikzpicture}
 \end{image}
+\figurelabel{26.26}
 \xmalt{The same three chains with the dimension of each target space in bold. First row: targets R 1 and R 1. Second row: targets R 1, R 2, R 1. Third row: targets R 1, R 3, R 3, R 1. The bold numbers read 1 1, then 1 2 1, then 1 3 3 1.}
 Here they are by themselves:
 \[
@@ -323,6 +334,7 @@ triangle can be extended, for example:
     \end{tikzcd}};
   \end{tikzpicture}
 \end{image}
+\figurelabel{26.27}
 \xmalt{The same triangle of chains with a fourth row added, whose arrows are unlabeled: smooth functions from R 4 to R 1, then to R 4, then to R 6, then to R 4, then to R 1. The target dimensions in the fourth row read 1 4 6 4 1.}
 In the fourth row, there are four(!) fundamental theorems of calculus. Moreover, this triangle can be extended \textit{infinitely!} The details of this are beyond the scope of this course. Math folks who know this eventually start calling all of these fundamental theorems ``\link[Stokes' Theorem]{https://en.wikipedia.org/wiki/Stokes_theorem}.''
 

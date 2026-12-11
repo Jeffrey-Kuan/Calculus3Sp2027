@@ -29,6 +29,7 @@ Suppose you wish to draw a sine curve on a circle like this:
     \end{axis}
   \end{tikzpicture}
 \end{image}
+\figurelabel{8.8}
 \xmalt{A circle with a wavy closed curve wrapped around it: a sine curve drawn along the circle, crossing it eight times and making four bumps outside the circle and four dips inside.}
 
 How do you do this? Well, a general method for placing one curve along
@@ -99,6 +100,7 @@ another is to use unit tangent and unit normal vectors!
         \end{axis}
       \end{tikzpicture}
     \end{image}
+\figurelabel{8.9}
 \xmalt{A circle of radius 3 centered at the origin. At several points around the circle, a blue unit tangent vector, t-hat of t, points along the circle in the counterclockwise direction, and a red unit normal vector, n-hat of t, points inward toward the center.}
     To add the sine curve, quite literally, add it in:
     \[
@@ -128,6 +130,7 @@ other words, we want to convert a curve like
 \begin{image}
   \includegraphics{curve.jpg}
 \end{image}
+\figurelabel{8.10}
 \xmalt{A thin curve in a three-dimensional box that loops around and crosses over itself, roughly in the shape of a twisted figure eight.}
 %% \begin{sageOutput}
 %% x(t) = sin(t)
@@ -140,6 +143,7 @@ into a thickened ``tube'' like
 \begin{image}
   \includegraphics{tube.jpg}
 \end{image}
+\figurelabel{8.11}
 \xmalt{The same figure-eight curve thickened into a tube, like a bent pipe following the curve.}
 %% \begin{sageOutput}
 %% var('s')
@@ -202,6 +206,7 @@ Let's see these vectors in action with our next example.
     \begin{image}
       \includegraphics{paraArrows.jpg}
     \end{image}
+\figurelabel{8.12}
 \xmalt{A curve in a three-dimensional box with a pair of arrows attached at several points along it: a red arrow and a blue arrow at each point, perpendicular to the curve and to each other.}
     We'll start by computing the
     \wordChoice{\choice[correct]{unit tangent}\choice{unit normal}\choice{unit binormal}}
@@ -225,6 +230,7 @@ Let's see these vectors in action with our next example.
     \begin{image}
       \includegraphics{paraArrows.jpg}
     \end{image}
+\figurelabel{8.13}
 \xmalt{A curve in a three-dimensional box with a pair of arrows attached at several points along it: a red arrow and a blue arrow at each point, perpendicular to the curve and to each other.}
     we see the unit normal vectors in red, and the unit binormal
     vectors in blue. So we now can plot our tube where $s$ runs from
