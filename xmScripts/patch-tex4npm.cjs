@@ -41,6 +41,26 @@ function readFile(relativePath) {
   console.log(`  patched ${relativePath} (mathjax selectors)`);
 }
 
+// Workaround for @ximera/answer 2.0.0: answer boxes inside AMS environments
+// (align, gather, ...) are emitted in mathjax-env containers, which the 2.0.0
+// selector does not look at, so \answer was left as literal text there.
+// (Already fixed in the components repository, not yet in the published package.)
+{
+  const relativePath = 'node_modules/@ximera/answer/postprocess.js';
+  const { file, text } = readFile(relativePath);
+  const before = "'span.mathjax-inline, div.mathjax-block, span.mathjax-block'";
+  const after = "'span.mathjax-inline, div.mathjax-block, span.mathjax-block, span.mathjax-env, div.mathjax-env'";
+  let updated = text;
+  if (!updated.includes('div.mathjax-env')) {
+    if (!updated.includes(before)) {
+      throw new Error(`Could not find the expected selector in ${relativePath} for the mathjax-env workaround.`);
+    }
+    updated = updated.replaceAll(before, after);
+    fs.writeFileSync(file, updated);
+  }
+  console.log(`  patched ${relativePath} (answers inside align and other AMS environments)`);
+}
+
 // Workaround for tex4npm 2.0.0: remove the rewrite that prepends ../ to the
 // img src attributes in the copied activity pages.
 {
