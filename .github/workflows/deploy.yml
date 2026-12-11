@@ -52,6 +52,18 @@ jobs:
           XM_TEX_DIAGNOSTICS: full   # leave each page's TeX .log in place so the step below can save it
         run: ./xmScripts/xmlatex2 --install-deps
 
+      - name: "Debug: run the figure-export pass by hand"
+        if: always()
+        run: |
+          ls -a . .tex4npm 2>/dev/null | head -40
+          cd greensTheorem
+          rm -f digInDivergenceAndGreensTheorem-figure*
+          TEXINPUTS="$PWD/../.tex4npm/texmf//:" pdflatex -recorder -interaction=nonstopmode -shell-escape -file-line-error '\PassOptionsToClass{tikzexport}{ximera}\PassOptionsToClass{xake}{ximera}\nonstopmode\input{digInDivergenceAndGreensTheorem}' > /tmp/pdfpass.txt 2>&1 || echo "pdflatex exit $?"
+          echo "---- errors"; grep -n -E '^!|:[0-9]+: |Emergency|Fatal|external|figure[0-9]' /tmp/pdfpass.txt | head -60
+          echo "---- tail"; tail -40 /tmp/pdfpass.txt
+          ls -la | grep -i figure | head -20
+          for f in digInDivergenceAndGreensTheorem-figure1.log; do [ -f $f ] && { echo "---- $f"; grep -n -E '^!|:[0-9]+: ' $f | head; tail -30 $f; }; done || true
+
       - name: Do not publish the TeX logs
         if: always()
         run: find dist -name '*.log' -delete || true
